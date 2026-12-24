@@ -1,7 +1,7 @@
 {
-  "version": "2.24.3",
+  "version": "2.24.4",
   "url": "https://raw.githubusercontent.com/Tormen28/wordch4t-updates/main/wordch4t-mini.zip",
-  "sha256": "b3f35abf87bce605770bb2899227ebadc61db10317e953bbaf1635e67f94c40d",
-  "notes": "El auto-update ahora copia todo lo que trae el paquete (bridge, assets, scripts) y nunca toca tus datos",
-  "fecha": "2026-11-01T01:19:56.339Z"
+  "sha256": "6f5fb4bc294778c8c9e1b9f1d52378aee0e87f6325b5addcde3961911e8eaa3e",
+  "notes": "v2.24.4 — los regalos destapan siempre sus letras (catálogo de la sala) + 40 mejoras de estabilidad, overlay, panel, datos y bridge",
+  "fecha": "2026-12-24T20:28:51.031Z"
 }
